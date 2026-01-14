@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WaveStream</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>WaveStream</h1>
+      <p>Green–Blue Music Streaming Website</p>
+    </header>
+
+    <div class="player">
+      <div class="now-playing" id="nowPlaying">Select a song</div>
+      <audio id="audioPlayer" controls></audio>
+    </div>
+
+    <div class="playlist">
+      <h2>Playlist</h2>
+      <div class="track" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+        SoundHelix Song 1
+      </div>
+      <div class="track" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3">
+        SoundHelix Song 2
+      </div>
+      <div class="track" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3">
+        SoundHelix Song 3
+      </div>
+    </div>
+
+    <footer>
+      © 2026 WaveStream
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
